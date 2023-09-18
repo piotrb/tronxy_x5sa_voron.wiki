@@ -48,3 +48,10 @@ In the "Beyond" category ..
 [Z and Bed Assembly](Z-and-Bed-Assembly)
 
 [XY Setup](XY-Setup)
+
+---
+
+# Credits & Acknowledgements
+
+* [Sanity Agathion](https://forum.vorondesign.com/members/sanity-agathion.13/) on the VoronDesign Forum for encouraging me to go through with this build
+* [@MatthewSitton](https://www.printables.com/@MatthewSitton_362947) on Printables for the amazing [TronXY X5SA CAD](https://www.printables.com/model/372048-tronxy-x5sa-full-cad-model) which made starting out on the Voron-izing work so much easier.

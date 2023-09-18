@@ -12,7 +12,7 @@ There was few problems:
 The bed assembly is for the most part stock, the main difference is that the square rods had to be trimmed to fit inside the frame.
 I played with a few ides but the main one I'm going to try to implement is a very Voron 1.8 style system.
 
-1. Trim the square rods by 32mm one each side (this will algin the original Screw/Rod plate with the new Z motor position
+1. Trim the square rods by `32mm` one each side (this will algin the original Screw/Rod plate with the new Z motor position
 2. Drill & M3 Tap those rods to allow to use a similar to original 2 screw attachment to allow the bed frame to stay stable and square.
 
 ## Bed

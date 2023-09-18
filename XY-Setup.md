@@ -4,6 +4,8 @@ First of all, there is a number of extrusions needed to be ordered .. 4 in total
 
 First there is the XY sub-level itself. This design is shared between the 1.8 and Trident.
 
+On the Trident spec, this sub-level is ~105mm down from the top of the frame.
+
 Item | Length | Qty
 --- | --- | ---
 Side Gantry Extrusions | 420mm | 2

@@ -15,6 +15,12 @@ I played with a few ides but the main one I'm going to try to implement is a ver
 1. Trim the square rods by 32mm one each side (this will algin the original Screw/Rod plate with the new Z motor position
 2. Drill & M3 Tap those rods to allow to use a similar to original 2 screw attachment to allow the bed frame to stay stable and square.
 
+## Bed
+
+For the most part stock ...
+
+I may very quickly want to get a Spring Steel surface though .. not sure how much pain the stock Glass bed will be.
+
 ## Note about Z Height
 
 Due to the addition of the 1.8/Trident style Gantry level extrusions, the length of the Rods and Screws must be shortened.

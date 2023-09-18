@@ -33,6 +33,7 @@ Goals:
 * Start thinking about what would be needed to take this towards a trident design.
 * I know the bed assembly will be a bit of a problem, so that will need some serious thought
 * The rest actually shouldn't be too much of a problem, re-print a bunch of the parts, move the linear rails below the extrusions .. etc .. I'm already trying to hybridize Trident elements in the original design to make this as waste-less as possible.
+* I'll likely wait until this phase to install the TAP, I have a kit for it kicking around, so I'm keen to know if the bed is now stable enough for it to be reliable.
 
 In the "Beyond" category .. 
 

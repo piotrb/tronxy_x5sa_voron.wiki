@@ -4,12 +4,16 @@ First of all, there is a number of extrusions needed to be ordered .. 4 in total
 
 First there is the XY sub-level itself. This design is shared between the 1.8 and Trident.
 
-* Side Gantry Extrusions - x2 - 420mm
-* Back Motor Extrusion - x1 - 360mm
+Item | Length | Qty
+--- | --- | ---
+Side Gantry Extrusions | 420mm | 2
+Back Motor Extrusion | 360mm | 1
 
 And then I also decided to use Trident's Back Support (and third Z rail) extrusion for extra support. This sets up the frame for being able to try to go Trident style 3 Z motors eventually.
 
-* Back Support Extrusion - x1 - 405mm
+Item | Length | Qty
+--- | --- | ---
+Back Support Extrusion | 405mm | 1
 
 ## XY/AB assembly
 

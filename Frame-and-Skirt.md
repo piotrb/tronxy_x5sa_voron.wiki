@@ -23,6 +23,11 @@ M3x8 SHCS | 4
 
 ## Skirt Panels:
 
+Notes:
+
+* Frame Depth is 10mm less than the 350mm spec .. which means I may have to use the 300mm spec side skirts .. and find a way to patch the gap .. 
+* Width is 20mm more than the 350mm spec .. which means I will have to use the 350mm spec front/back center pieces, but stretch them by 20mm
+
 I tried to re-use the original panels as much as possible. The only pieces I had to re-size was the center pieces, so the side pieces are original Trident parts. The side-middle and the front/back middles are slightly resized to cover the frame size differences.
 
 ## Front Display:

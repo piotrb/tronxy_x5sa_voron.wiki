@@ -8,6 +8,19 @@ Because of the differences between using cleaner joints and just 2020 extrusions
 
 I opted to just re-use the original rubber feet that came with the Tronxy, just stick a M5 screw through them and they work.
 
+Materials Used:
+
+Item | Qty | Notes
+--- | --- | ---
+M3x6 BHCS | 12 | for attaching the accent to the legs
+M5x16 BHCS | 4 | for the actual rubber feet
+M5 Nut | 4 | also for the rubber feet
+The Tronxy rubber feet | 4 | you can easily put a M5 screw through them
+M5 T-Nut | 4
+M3 T-Nut | 4
+M5x10 BHCS | 4 | or a couple of washers and a M5x12 .. its for the legs .. probably doesn't need to be that perfect
+M3x8 SHCS | 4
+
 ## Skirt Panels:
 
 I tried to re-use the original panels as much as possible. The only pieces I had to re-size was the center pieces, so the side pieces are original Trident parts. The side-middle and the front/back middles are slightly resized to cover the frame size differences.

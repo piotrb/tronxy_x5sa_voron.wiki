@@ -36,7 +36,8 @@ The motors do use a bit of a weird way of attaching to the metal plates, half of
 * Short screw length: ~33.5mm with head .. 
 * Long screw: 41.8 with head
 * So ~8.3mm have to be trimmed down from those long ones
-* And then 4x M3x12 screws can attach it to the V1.8 Z motor mounts 
+* And then 4x M3x12 screws can attach it to the V1.8 Z motor mounts
+* In the early phases, I'm just using 2x M3x12, probably want to upgrade to 4 screws in the final fit
 
 The Screw will have to be shortened. The how and by how much is TBD.
 

@@ -31,6 +31,13 @@ See: [XY Setup](XY-Setup)
 
 The Motors will move inside the frame Voron 1.8 style (identical mounting part). They should align perfectly with the trimmed bed mount, so the original screw attachment can be re-used.
 
+The motors do use a bit of a weird way of attaching to the metal plates, half of the stepper screws are longer and they were pulled through the plate.
+
+* Short screw length: ~33.5mm with head .. 
+* Long screw: 41.8 with head
+* So ~8.3mm have to be trimmed down from those long ones
+* And then 4x M3x12 screws can attach it to the V1.8 Z motor mounts 
+
 The Screw will have to be shortened. The how and by how much is TBD.
 
 I have some old screws from my Ender 3 conversion, I may use that to test the cut/finish.

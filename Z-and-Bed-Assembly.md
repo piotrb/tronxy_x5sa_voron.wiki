@@ -57,3 +57,15 @@ The attachment to the bed frame will be interesting.
 Ideally I'd like to re-use the original bearings, after all the goal of this project is to waste as little as possible :). In order to do that I'll have to remove the flanges from those bearings, and then press-fit them into redesigned part that's based on the 1.8 mount. Now I don't actually understand how the 1.8 part was normally fitted, or how tight it was, etc .. from some trial fits, it feels very snug when I try to insert the bearing into it .. but maybe that's good .. it'll hold in place well :) .. hope the ASA I printed the part from is strong enough to take a bit of stretch.
 
 Worst case 4 `LM8LUU` bearings will need to be added to the BOM. I will try to cut the flanges off though first and see if I can salvage them, they appear to be heat fitted (but I don't want to heat it up with the bearing inside, since that feels like it'll melt/damage it), so I'll just have to try to cut it.
+
+Update 1:
+
+The rods will need to be shortened by ~123mm. I designed a cutting jig to make it easier to get the size right.
+Still need to see how well my dremel rotary tool will handle cutting the rods.
+
+Trying to figure out how long the screws should be .. this calculation is a bit tricky .. 
+
+In the Voron 1.8 design .. the screws are well below the top of the linear rods .. 
+But the trick seems to be to basically algin it so that the linear bearing assemblies touch the top printed stopper .. everything above that is extra rod .. 
+
+I probably want to finish the CAD a bit more before I make that final determination .. since I have a bit of catching up to do in order to reflect the final state of the bed/Z in the current design .. then I can figure out how much the rods need to be cut .. not like that will be an issue until I'm ready to actyally put in the X axis anyways .. 

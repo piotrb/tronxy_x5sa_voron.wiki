@@ -69,3 +69,7 @@ In the Voron 1.8 design .. the screws are well below the top of the linear rods 
 But the trick seems to be to basically algin it so that the linear bearing assemblies touch the top printed stopper .. everything above that is extra rod .. 
 
 I probably want to finish the CAD a bit more before I make that final determination .. since I have a bit of catching up to do in order to reflect the final state of the bed/Z in the current design .. then I can figure out how much the rods need to be cut .. not like that will be an issue until I'm ready to actyally put in the X axis anyways .. 
+
+Ok on a quick look .. ~95mm may need to be chopped off .. I just need to figure out how to finish that cut ... its one of the few things that may need a half decent finish .. 
+
+Also if the original screw is ~453mm .. chopping 95mm would put it at about 358mm total .. my old ender Z screws may actually work here .. they're just around this size .. so I'll have to play with it .. it  at least gives me a backup plan .. and a better sized "make do" option .. 

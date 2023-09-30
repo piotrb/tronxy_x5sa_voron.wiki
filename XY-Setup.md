@@ -15,7 +15,7 @@ And then I also decided to use Trident's Back Support (and third Z rail) extrusi
 
 Item | Length | Qty | Instructions
 --- | --- | --- | ---
-Back Support Extrusion | 405mm | 1 | M5 tap
+Back Support Extrusion | 405mm | 1 | M5 Tap
 
 ## XY/AB assembly
 

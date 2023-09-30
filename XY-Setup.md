@@ -8,14 +8,14 @@ On the Trident spec, this sub-level is ~105mm down from the top of the frame.
 
 Item | Length | Qty | Instructions
 --- | --- | --- | ---
-Side Gantry Extrusions | 420mm | 2 | M5 Tap
+Side Gantry Extrusions | 420mm | 2 | M5 Tap Both Ends
 Back Motor Extrusion | 360mm | 1 | 
 
 And then I also decided to use Trident's Back Support (and third Z rail) extrusion for extra support. This sets up the frame for being able to try to go Trident style 3 Z motors eventually.
 
 Item | Length | Qty | Instructions
 --- | --- | --- | ---
-Back Support Extrusion | 405mm | 1 | M5 Tap
+Back Support Extrusion | 405mm | 1 | M5 Tap One Side
 
 ## XY/AB assembly
 

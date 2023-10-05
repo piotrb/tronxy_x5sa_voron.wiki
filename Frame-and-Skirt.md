@@ -30,6 +30,14 @@ Notes:
 
 I tried to re-use the original panels as much as possible. The only pieces I had to re-size was the center pieces, so the side pieces are original Trident parts. The side-middle and the front/back middles are slightly resized to cover the frame size differences.
 
+## Electronics
+
+I really like the idea of this mod: https://github.com/VoronDesign/VoronUsers/tree/master/printer_mods/LoganFraser/TridentInvertedElectronics
+
+I hated having to flip my SwitchWire to access the elctronics .. this will need some tinkering .. 
+
+It also mentions Using v2.4r2 Fan mounts .. I never really gave that a proper look .. it may make sense to consider skirt elements from the 2.4 instead ... 
+
 ## Front Display:
 
 TODO. I'm not a huge fan of using the two ribbon mounted LCD's .. the wiring gets annoying and the functionality is so limited :) .. so I ended up just adapting one of the back blank pieces as a blank center piece. This conversion doesn't really do a display .. I may get around to resizing the display mount one day.

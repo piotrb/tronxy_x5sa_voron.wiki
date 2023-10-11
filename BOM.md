@@ -28,6 +28,7 @@ There will be no attempt at recycling the toolhead, there really doesn't seem mu
 
 Item | qty | Notes
 --- | --- | ---
-M5x20-ish bolts | 4 | for the legs
-
+M5x20-ish Bolts | 4 | for the legs
+M5x16 BHSC Bolts | lots | these and the M6x10's are used for all sorts of mounting .. 
+M5x10 BHSC Bolts | lots |
 * Most of the other bits so far there is plenty of spares in the Tronxy kit.

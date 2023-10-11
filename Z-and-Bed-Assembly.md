@@ -73,3 +73,5 @@ I probably want to finish the CAD a bit more before I make that final determinat
 Ok on a quick look .. ~95mm may need to be chopped off .. I just need to figure out how to finish that cut ... its one of the few things that may need a half decent finish .. 
 
 Also if the original screw is ~453mm .. chopping 95mm would put it at about 358mm total .. my old ender Z screws may actually work here .. they're just around this size .. so I'll have to play with it .. it  at least gives me a backup plan .. and a better sized "make do" option .. 
+
+Yup my old screws are perfect length, so I didn't need to figure out how to cut them .. not using the voron spec stepper with embedded screw type things some Z height will be lost at the bottom .. 

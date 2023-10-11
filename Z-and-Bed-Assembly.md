@@ -21,6 +21,10 @@ For the most part stock ...
 
 I may very quickly want to get a Spring Steel surface though .. not sure how much pain the stock Glass bed will be.
 
+Note:
+
+Looking at how this is fitting into CAD, a bunch of Y space is being eaten up at the back, so it'd be good to be able to create some alternate mount which shifts the bed a bit forward .. I will start trying to make this a light weight thing that can be just attached to the existing aluminum frame that comes with the Tronxy .. I wouldn't want to try to replace the whole mount until I'm working on switching to a more solid Trident 3 stepper setup .. 
+
 ## Note about Z Height
 
 Due to the addition of the 1.8/Trident style Gantry level extrusions, the length of the Rods and Screws must be shortened.

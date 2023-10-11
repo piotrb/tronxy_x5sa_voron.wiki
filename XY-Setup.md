@@ -32,8 +32,14 @@ I'm going with the Trident style single linear rail design, but the Trident depe
 The X extrusion will have to be cut to by 40mm to make room for the Voron mounting on it.
 484mm -> 444mm
 
+The X linear rail I got will need to be cut .. since there is more X distance being eaten up by the mount, I over-estimated what will be needed there.
+
 I also played with the XY mounts .. and if I kind of rotate and swap them .. they end up seemingly aligning and fitting .. 
 
-This also means that I would be able to use the fancy voron 2 style unified XY endstop board from the look of it.
+This also means that I would be able to use the fancy voron 2 style unified XY endstop board from the look of it
+
+The chain path is a bit up in the air .. but it looks like it may work .. its a bit more .. specific now .. so I'm not sure that we can actually re-use the tronxy chains .. they are a bit clunky .. but the general idea seems to be that I'll be mounting the chains similar in principle as the standard 1.8 build does .. which is a chain fitting in the upper section above the Y axis .. the X chain should be no issue .. routing all the cables outside the chains may be a bit interesting too but I don't anticipate it being too much of a problem .. 
+
+I ended up using Mirrors of ALL the XY drive mount pieces .. The X caps, the AB drives and the Y attachments .. this flips the belt path entirely, but it does so uniformly .. so we should be able to use the Trident style parts, but driven on TOP of the extrusion instead of below .. This all looks pretty good in CAD, waiting for my extrusions to arrive .. 
 
  

@@ -31,4 +31,5 @@ Item | qty | Notes
 M5x20-ish Bolts | 4 | for the legs
 M5x16 BHSC Bolts | lots | these and the M6x10's are used for all sorts of mounting .. 
 M5x10 BHSC Bolts | lots |
+M3 T-Nuts | lots | skirts are held up by M3's mostly, and there will probably be more uses
 * Most of the other bits so far there is plenty of spares in the Tronxy kit.

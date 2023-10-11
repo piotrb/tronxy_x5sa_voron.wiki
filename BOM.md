@@ -9,7 +9,7 @@ Tronxy x5sa Kit | 1 | don't bother with the PRO, its just more leftovers
 Item | qty | Notes
 --- | --- | ---
 350mm MGN9H | 2 | (for the Y)
-450mm MGN12H | 1 | (for the X)
+450mm MGN12H | 1 | (for the X) -- this is wrong .. we need it to be 400mm I think
 DIN Rail 484mm | 2 |
 Power Recepticle | 1 |
 Piles of ASA filament | |

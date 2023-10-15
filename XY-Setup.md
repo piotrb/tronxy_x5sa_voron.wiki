@@ -31,7 +31,7 @@ I'm going with the Trident style single linear rail design, but the Trident depe
 
 The X extrusion will have to be cut down to ~450mm to make room for the Voron mounting on it.
 
-The X linear rail I got will need to be cut .. since there is more X distance being eaten up by the mount, I over-estimated what will be needed there.
+The X linear rail I got will need to be cut to 400mm .. since there is more X distance being eaten up by the mount, I over-estimated what will be needed there.
 
 I also played with the XY mounts .. and if I kind of rotate and swap them .. they end up seemingly aligning and fitting .. 
 

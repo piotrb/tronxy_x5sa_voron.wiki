@@ -1,0 +1,7 @@
+Back Panel: 473mm x 503mm
+Decking: 458mm x 488mm
+Bottom: 508mm x 478mm
+
+In the Voron 1.8 mode, I'm opting for a split deck design .. this allows for it to be easily removed from the top, even with the Z motors in place.
+
+Given that the decking shape is quite different between the V1.8 and VT .. the decking will need to be replaced once in VT mode, not an issue with Corrugated Plastic being cheap :) 

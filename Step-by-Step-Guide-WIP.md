@@ -1,4 +1,4 @@
-0. Shopping
+# 1. Shopping
 
 You will need to order a few extrusion pieces:
 * 420mm (x2) with m5 tap on both ends
@@ -16,7 +16,7 @@ While you're there also pick up:
 
 The stock linear bearings can be damaged easily when trying to de-flange them .. so you may as well have spares, and they seemed smoother for me when I replaced them anyways.
 
-1. Frame
+# 2. Frame
 
 Assemble the frame as per the Tronxy spec
 
@@ -24,6 +24,9 @@ Assemble the frame as per the Tronxy spec
 > Print out the drill guides for the blind joints as well as the spacing helpers. (you can print this in PLA if that makes it easier, these are disposable helpers)
 
 Drill out the ~4 mm access holes through the wide end of the 2040 extrusions as per the guide.
+
+What this looks like:
+![PHOTO-2023-12-11-10-32-34](https://github.com/piotrb/tronxy_x5sa_voron/assets/13251/9716e8e5-70cd-44ae-a9ce-28f93758f804)
 
 > [!NOTE]
 > TODO: add some photos/drawings on how to do this

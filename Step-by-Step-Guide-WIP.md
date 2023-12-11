@@ -16,6 +16,9 @@ The stock linear bearings can be damaged easily when trying to de-flange them ..
 
 Assemble the frame as per the Tronxy spec
 
+Have a look over the blind joint information in the Trident Manual (Page 10)
+https://github.com/VoronDesign/Voron-Trident/blob/main/Manual/Assembly_Manual_Trident.pdf
+
 > [!IMPORTANT]
 > Print out the drill guides for the blind joints as well as the spacing helpers. (you can print this in PLA if that makes it easier, these are disposable helpers)
 
@@ -31,7 +34,6 @@ Take off the top pieces of the frame, and slide in the pre-threaded cross-bars (
 
 Between the Trident Assembly guide and the Trident Frame Upgrade guide you can find some tips visually on how this is supposed to come together. We're just using slightly different lengths of the drill guides.
 
-https://github.com/VoronDesign/Voron-Trident/blob/main/Manual/Assembly_Manual_Trident.pdf
 https://github.com/VoronDesign/Voron-Trident/blob/main/Manual/Frame_Upgrade_Trident.pdf
 
 > [!IMPORTANT]

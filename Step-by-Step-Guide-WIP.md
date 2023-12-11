@@ -5,10 +5,6 @@ You will need to order a few extrusion pieces:
 * 360mm (x1) no tap
 * 405mm (x1) M5 tap on one side only (both sides is ok, but only need one)
 
-
-> [!WARNING]
-> I also purchased an extra 450mm 2020 extrusion .. now I'm not sure why .. need to check into it .. I should have just used the stock X extrusion .. but if I did .. where is this extra extrusion .. 
-
 I had good success with this store: https://www.aliexpress.com/store/911747370 they have preset sized extrusions, but they will cut/tap them on request. They did that quite quickly for me and the packaging was great too, good padding, so there little change of damage in transit.
 
 While you're there also pick up:

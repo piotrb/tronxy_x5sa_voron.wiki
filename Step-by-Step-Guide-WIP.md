@@ -57,3 +57,47 @@ You will need to do a similar thing with the 405mm piece, just with a single scr
 
 Secure them loosely to the frame (why not, take care of the loose piece of extrusion)
 
+# 3. Skirts
+
+Print a bunch of stuff (standard Voron settings)
+1. Print the corner pieces as per Trident spec
+2. Print the Fan holding assemblies as per Trident spec.
+3. Print the 350mm spec Front left/right skirt pieces
+4. Print the Rear Left/right pieces .. I did create a slight variant of the power inlet piece .. but it being a main "power" component (and generally cheap, I recommend you replace it with the Voron spec at least Adam tech version) .. but you can just use the stock one too .. up to you how you feel about the safety of the stock electrical components.
+5. Print my customized extra large back center piece in 3 parts
+6. Print my customized left/right skirt parts
+7. Choice:
+  a. Print the customized blank center piece
+  b. Or print the stock Trident Mini12864 assembly
+8. Choice:
+  a. Print my customized stock foot adapters
+  b. Or don't .. and purchase the stock larger round feet as per Trident spec, they're quite cheap and readily available on Amazon .. I liked this option more, it seems to allow the frame to feel more rigid on the feet.
+
+Assemble all that basically according to the Trident spec, with the few customized pieces swapped in.'
+
+You will likely need a bunch of fasteners here, a bunch of M3 SH screws, some M5 and a bunch of t-nuts, and I think an M5 Hex Nut for each foot.
+
+# 4. Z Assembly
+
+> [!IMPORTANT]
+> Print out the Bed Mount trimming jig, and the Linear Rod trimming Jig.
+
+1. Trim those parts as needed.
+2. You will need to drill some M4 holes and Tap them (I think its ~3.5mm drill, but double check) .. the jig has the holes for where you need to drill.
+
+> [!NOTE]
+> TODO: add some photos/drawings on how to do this
+
+Assemble the bed mount similar to how it would be for the Tronxy, but now using the trimmed mount positions.
+
+1. Option:
+  a. Try to de-flange the stock linear bearings -- you will likely need to cut the flange open on two ends and then try to pry it off. Be careful not to get filings into the inside of the bearings and not to lose balls from it due to the vibrations.
+  b. Just buy some linear bearings (I suggested a store that also sells you the extra extrusion pieces) .. the bearings are quite cheap, so its a case of why not .. 
+2. Print my custom linear bearing mounts
+3. Print the Voron 1.8 Z motor mount plates and the linear rod fasteners
+4. Choice:
+  a. Try to trim the stock Z rods to the correct length ~350mm (I've not tried this)
+  b. Or purchase some correctly sized rods (I had some leftovers from an Ender 3)
+  c. Or purchase some motors with built in rods .. I've not done this .. I'm going to go with this option when I start converting towards a Trident design)
+5. Assemble all of this together into a working Z mount (just the bed mount for now, don't attach the bed)
+

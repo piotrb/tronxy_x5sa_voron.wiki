@@ -23,6 +23,7 @@ https://github.com/VoronDesign/Voron-Trident/blob/main/Manual/Assembly_Manual_Tr
 
 > [!IMPORTANT]
 > Print out the drill guides for the blind joints as well as the spacing helpers. (you can print this in PLA if that makes it easier, these are disposable helpers)
+> You can find them in `STL/Frame` folder of the repo. These are specifically `105mm Y Alignment Spacer x2.stl`, `115mm Extrusion Drill Guide.stl` and `Back Center Drill Guide A.stl` (as well as the `Back Center Drill Guide B.stl` counterpart). You will need the last two in a second.
 
 Drill out the ~4 mm access holes through the wide end of the 2040 extrusions as per the guide.
 
@@ -49,7 +50,8 @@ For the bottom access holes, I made a different kind of guide, made up of 2 part
 You will need to do a similar thing with the 405mm piece, just with a single screw, take apart as much of the frame as needed (probably just the two bottom screws holding the back bottom extrusion) and slide the vertical piece in. Tighten it using the access hole you made. This being exactly centered is not as big of a deal.
 
 > [!IMPORTANT]
-> Print out the back corner braces (ABS)
+> Print out the back corner braces (ABS) (from the Trident STLs)
+> Located: https://github.com/VoronDesign/Voron-Trident/tree/main/STLs/Z_Assembly .. specifically `z_rear_extrusionbracket_left.stl` and `z_rear_extrusionbracket_right.stl`.
 
 Secure them loosely to the frame (why not, take care of the loose piece of extrusion)
 

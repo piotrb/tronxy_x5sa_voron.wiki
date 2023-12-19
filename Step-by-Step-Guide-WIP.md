@@ -101,3 +101,30 @@ Assemble the bed mount similar to how it would be for the Tronxy, but now using 
   c. Or purchase some motors with built in rods .. I've not done this .. I'm going to go with this option when I start converting towards a Trident design)
 5. Assemble all of this together into a working Z mount (just the bed mount for now, don't attach the bed)
 
+# 5. XY
+
+1. You will need a bunch of components .. mostly pulleys, bearings, and fasteners.
+2. You need to print my inverted versions of the XY system
+3. I focused on making the "xy limit pod" system to work .. it possible to use the V1.8 style Y endstop located next to the motor .. and then we'd need a modified toolhead mount that allows for an endstop switch .. If there is enough interest I could try to design the right pieces to make that system work .. what I really gave up on trying to make work is the X chain setup .. the inverted components just don't fit a chain on the X properly .. so this setup expects to use an umbilical style setup, ideally with a CANBUS toolhead.
+4. I bought some magnetic sensor pod board for the XY limit .. but you're free to use the standard microswitch version of it from the Voron Trident spec.
+5. I have a fair bit of little modifications to attach the Y chain.
+
+# 6. Bed
+
+1. you will need the custom bits of mounting for the chain top and bottom .. 
+2. and then you mount the bead .. with all its 6 leveling screws .. 
+3. the chain attachment fits in-between the right back screws .. you want to fit that all before you mount the bed
+4. I highly recommend getting the spring steel print surface for the Tronxy x5sa .. it seems overpriced .. but I think its worth it over the stock glass bed .. you can defainitly make do with the glass bed to start with
+
+# 7. Toolhead
+
+This setup can fit any regular Voron toolhead. Given we're not using any parts from the stock toolhead .. its your choice what setup you use here.
+
+# 8. Electronics
+
+1. Get a DIN rail .. ~1000mm will be just enough to cut the two pieces you need, with a tiny sliver leftover.
+2. The stock PSU will work well enough with the Meanwell 350 mount pieces .. the only problem with it is that its a fair bit taller and basically there would be no air flow if you attach the bottom panel .. the stock PSU also does not turn off its FAN even when idle .. so its quite loud .. I'd recommend getting a genuine Meanwell 350 PSU, it's smaller and the fan turns off when not needed.
+3. You will need a 4 driver controller board (so pretty much anything will do) .. 
+4. A raspberry PI .. ideally a Pi4, a Pi3b will be ok if you don't run a camera
+
+You will need to wire it all up in a way that makes sense :) 

@@ -1,5 +1,7 @@
 # 1. Shopping
 
+## 1. For the Frame
+
 You will need to order a few extrusion pieces:
 * 420mm (x2) with m5 tap on both ends
 * 360mm (x1) no tap

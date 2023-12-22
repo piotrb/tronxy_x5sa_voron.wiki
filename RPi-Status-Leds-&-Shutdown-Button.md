@@ -42,3 +42,9 @@ Now I just have to get the wiring right ..
 - need to then figure out what resistor to use .. 
 - based on the calculator .. 68 ohms should do it .. (Blue, Gray, Black)
 
+Then something like this should work:
+
+* note, I'm already using the first 6 pines in that row for controlling a PWM fan for the RPi itself, so this could clip in on the next 5 pins nicely
+
+![image](https://github.com/piotrb/tronxy_x5sa_voron/assets/13251/8ce976f2-d76a-4be7-a46d-059b2c234495)
+

@@ -29,9 +29,9 @@ Red: panic-indicator (fancy way to hopefully be able to see the RPi is crashed .
 Based on the docs available I should be able to just make that work with 3 dt-overlay lines .. 
 
 ```
-dtoverlay=gpio-led,gpio={GREEN},label=power,trigger=default-on,default-state=off
-dtoverlay=gpio-led,gpio={RED},label=panic,panic-indicator=true,default-state=off
-dtoverlay=gpio-led,gpio={YELLOW},label=disk,trigger=disk-activity,default-state=off
+dtoverlay=gpio-led,gpio=23,label=power,trigger=default-on,default-state=off
+dtoverlay=gpio-led,gpio=25,label=panic,panic-indicator=true,default-state=off
+dtoverlay=gpio-led,gpio=24,label=disk,trigger=disk-activity,default-state=off
 ```
 
 ---

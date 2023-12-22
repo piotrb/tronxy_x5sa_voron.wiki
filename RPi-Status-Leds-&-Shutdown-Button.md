@@ -1,0 +1,44 @@
+So I wanted to have a front visible set of status LEDs and a power button to safely shut down the RPi without having to open the UI.
+
+https://forums.raspberrypi.com/viewtopic.php?t=343731
+
+https://github.com/raspberrypi/linux/blob/996f28d6295ad091f7edb462b52a91c8112019d1/arch/arm/boot/dts/bcm2711-rpi-4-b.dts#L523
+
+https://github.com/raspberrypi/linux/blob/996f28d6295ad091f7edb462b52a91c8112019d1/Documentation/devicetree/bindings/leds/common.yaml#L82
+
+https://forums.raspberrypi.com/viewtopic.php?t=101598
+
+https://kitronik.co.uk/blogs/resources/which-resistor-should-i-use-with-my-led
+
+https://kitronik.co.uk/blogs/resources/led-resistor-value-calculator
+
+https://www.richinfante.com/2021/08/11/raspberry-pi-gpio-status-lights
+
+--
+
+I designed up a front "hex" mounted thing to hold the LEDs and the button .. 
+
+![image](https://github.com/piotrb/tronxy_x5sa_voron/assets/13251/987c4307-284d-4f36-bcc8-1d1c2b51dace)
+
+I want to use 3 LEDs .. 
+
+Green: System Status (so it should be "on" when the system is on)
+Yellow: Disk Activity
+Red: panic-indicator (fancy way to hopefully be able to see the RPi is crashed .. 
+
+Based on the docs available I should be able to just make that work with 3 dt-overlay lines .. 
+
+```
+dtoverlay=gpio-led,gpio={GREEN},label=power,trigger=default-on,default-state=off
+dtoverlay=gpio-led,gpio={RED},label=panic,panic-indicator=true,default-state=off
+dtoverlay=gpio-led,gpio={YELLOW},label=disk,trigger=disk-activity,default-state=off
+```
+
+---
+
+Now I just have to get the wiring right .. 
+
+- need to confirm that the status LEDs output 3.3v .. this is fairly sure thing .. 
+- need to then figure out what resistor to use .. 
+- based on the calculator .. 68 ohms should do it .. (Blue, Gray, Black)
+

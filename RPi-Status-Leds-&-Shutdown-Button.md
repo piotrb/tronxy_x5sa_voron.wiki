@@ -26,6 +26,9 @@ Green: System Status (so it should be "on" when the system is on)
 Yellow: Disk Activity
 Red: panic-indicator (fancy way to hopefully be able to see the RPi is crashed .. 
 
+And I had a little button handy .. so it looks like this:
+![WhatsApp Image 2023-12-21 at 21 53 44_223efa18](https://github.com/piotrb/tronxy_x5sa_voron/assets/13251/da4138f6-f2ed-4762-82e7-292ab4254d18)
+
 Based on the docs available I should be able to just make that work with 3 dt-overlay lines .. 
 
 ```

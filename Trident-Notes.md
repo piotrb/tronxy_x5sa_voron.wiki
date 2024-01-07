@@ -8,3 +8,6 @@ I may also want to copy the idea https://forum.vorondesign.com/members/dread.623
 so in that case .. 
 
 * 2x 490mm
+
+The extra extrusions should be M5 tapped .. 
+The Bed extrusions .. I guess we only need the 300mm one to be tapped on one side

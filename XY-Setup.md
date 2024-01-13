@@ -42,3 +42,10 @@ The chain path is a bit up in the air .. but it looks like it may work .. its a 
 I ended up using Mirrors of ALL the XY drive mount pieces .. The X caps, the AB drives and the Y attachments .. this flips the belt path entirely, but it does so uniformly .. so we should be able to use the Trident style parts, but driven on TOP of the extrusion instead of below .. This all looks pretty good in CAD, waiting for my extrusions to arrive .. 
 
  
+---
+
+Belt lengths .. 
+
+Without the "maximizing Y" mods .. the belts are ~190mm each .. 
+
+with the maximizing mod .. we're adding .. just a bit under 40mm length to the rail .. so 2x that of belt .. so ~80 .. so ~270mm per side .. this is with a lot of padding .. 

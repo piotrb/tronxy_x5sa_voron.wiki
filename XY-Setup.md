@@ -48,4 +48,4 @@ Belt lengths ..
 
 Without the "maximizing Y" mods .. the belts are ~190mm each .. 
 
-with the maximizing mod .. we're adding .. just a bit under 40mm length to the rail .. so 2x that of belt .. so ~80 .. so ~270mm per side .. this is with a lot of padding .. 
+with the maximizing mod .. we're adding .. just a bit under ~32mm length to the rail .. so 2x that of belt .. so ~64 .. so ~225 per side .. this is with a lot of padding .. 
